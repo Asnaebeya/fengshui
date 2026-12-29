@@ -2,7 +2,7 @@
 <html lang="th">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ธาตุฮวงจุ้ย Feng shui</title>
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-512.png">
@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="ฮวงจุ้ย">
 <meta name="theme-color" content="#d94a00">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1d120c);--ink:light-dark(#2b1a12,#fbeee6);--soft:light-dark(#6b564b,#cdb5a8);
 --ring:light-dark(#f4ebe5,#33231a);--line:light-dark(#d9c8be,#5a4437);--hot:light-dark(#d94a00,#ff8a4d);--top:light-dark(#d94a00,#a83a00);
@@ -75,6 +75,37 @@ h3{margin:0 0 2px;font-size:18px;line-height:1.35}
 .src.add{border:2px dashed var(--hot);color:var(--hot);font-weight:700}
 @media(max-width:350px){#cards{grid-template-columns:1fr 1fr}}
 @media(max-width:350px){select,button{font-size:16px}select{padding:0 26px 0 10px;background-position:right 8px center}}
+</style>
+<style>
+/* UI UX Pro Max version: only the look changes. */
+:root{--page:light-dark(#fbf4ef,#140b07);--bg:light-dark(#fff,#24160f);--ring:light-dark(#f8ece4,#372519);--line:light-dark(#ead9cf,#4d392d);--soft:light-dark(#66503f,#d3bcae);--shadow:light-dark(#6b2a0a1f,#0000)}
+body{background:var(--page);font-family:"Noto Sans Thai",Thonburi,"Leelawadee UI",sans-serif;line-height:1.6;padding-bottom:max(24px,env(safe-area-inset-bottom))}
+header{padding:max(24px,env(safe-area-inset-top)) max(16px,calc(50vw - 260px)) 56px;border-radius:0 0 28px 28px}
+h1{font-size:28px;margin-bottom:8px}
+h2{font-size:20px}
+label{font-size:14px;font-weight:500}
+.row{gap:12px;margin-top:12px}
+select,button{min-height:48px;font-size:16px;transition:background-color .15s,transform .15s}
+button:active{transform:scale(.97)}
+#age{font-size:16px;margin-top:16px}
+main>section{width:min(calc(100% - 32px),520px);margin:16px auto 0;padding:20px 16px;border-radius:20px;background:var(--bg);box-shadow:0 2px 12px var(--shadow)}
+main>section:first-child{display:flex;flex-direction:column;margin-top:-36px;position:relative}
+#num{order:-1;margin:0;padding:0 0 16px;border:0;border-bottom:1px solid var(--line);gap:16px}
+#n{display:grid;place-items:center;flex:none;width:80px;height:80px;border-radius:24px;background:var(--top);color:#fff;font-size:52px}
+#g{font-size:20px}
+#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px;text-align:left}
+#cards>div{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:10px;align-content:center;padding:12px 10px;border-radius:16px;background:var(--ring)}
+#cards svg{--ring:var(--bg);grid-area:1/1/4/2;align-self:center;width:44px}
+#cards b{grid-area:2/2;font-size:17px}#cards small{grid-area:3/2;font-size:14px;line-height:1.35}
+#cards small:last-child{grid-area:1/2;font-size:13px}
+#warn,.note{border-radius:16px}
+#why{background:none;box-shadow:none;padding:16px 0 0}
+#why>h2,#why>small,#why>p{padding:0 4px}
+#why>.src{margin-left:4px}
+#why article{margin-top:16px;border-radius:20px;box-shadow:0 2px 12px var(--shadow)}
+.rel small,.ends,.src{font-size:14px}
+@media(max-width:350px){#cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
