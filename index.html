@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ธาตุฮวงจุ้ย Feng shui</title>
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ฮวงจุ้ย">
+<meta name="theme-color" content="#d94a00">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d120c);--ink:light-dark(#2b1a12,#fbeee6);--soft:light-dark(#6b564b,#cdb5a8);
+--ring:light-dark(#f4ebe5,#33231a);--line:light-dark(#d9c8be,#5a4437);--hot:light-dark(#d94a00,#ff8a4d);--top:light-dark(#d94a00,#a83a00);
+--Water:light-dark(#0b69b7,#5fb2f5);--Wood:light-dark(#0b7a3b,#4fcb82);--Fire:light-dark(#d3101f,#ff6f74);--Earth:light-dark(#8a6400,#f0c62e);--Metal:light-dark(#666c70,#c3c9cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Sarabun,"Noto Sans Thai",Thonburi,"Leelawadee UI",sans-serif;overflow-x:clip}
+header,main>section{padding:24px max(16px,calc(50vw - 260px))}
+header{background:var(--top);color:#fff}
+h1{margin:0 0 16px;font-size:32px;line-height:1.2}
+h2{margin:0 0 4px;font-size:22px;line-height:1.3}
+p{margin:0}small{font-size:14px;color:var(--soft);display:block;line-height:1.4}
+.row{display:grid;grid-template-columns:3fr 5fr 6fr;gap:8px;margin-top:10px}
+.row.two{grid-template-columns:1fr 1fr}
+label{font-size:14px}
+select,button{width:100%;min-height:46px;border-radius:10px;font:600 16px/1.2 inherit;font-family:inherit}
+select{border:0;padding:0 8px;background:#fff;color:#2b1a12;color-scheme:light}
+button{border:2px solid var(--hot);background:transparent;color:var(--hot);cursor:pointer}
+button[aria-pressed=true]{background:var(--top);border-color:var(--top);color:#fff}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#age{margin-top:14px;font-weight:600}
+#cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;text-align:center}
+#cards svg{width:100%;max-width:84px}
+#cards b{display:block;font-size:18px;line-height:1.3}
+#cards small{font-size:13px}
+#num{display:flex;align-items:center;gap:18px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+#n{font-size:76px;line-height:1;font-weight:700;color:var(--hot)}
+#g{font-size:22px;font-weight:700;line-height:1.3}
+#wheel,#cycle{display:block;width:100%;margin-top:14px}
+text{font-family:inherit;text-anchor:middle;dominant-baseline:central}
+#warn{margin-top:18px;padding:14px 16px;border:2px solid var(--hot);border-radius:10px}
+#warn[hidden]{display:none}
+#why{background:var(--ring)}
+#why article{margin-top:18px;padding:16px;border-radius:14px;background:var(--bg)}
+h3{margin:0 0 2px;font-size:18px;line-height:1.35}
+.sum{padding:12px 0;border-top:1px solid var(--line)}
+.sum:first-child{border-top:0}
+.sum b{display:block;margin-top:6px;font-size:24px;white-space:nowrap}.pick+p,.ends+p{margin-top:12px}.sum b i{font-style:normal;color:var(--hot);font-size:30px}
+.bar{display:flex;margin-top:34px;position:relative}
+.bar div{padding:8px 0;text-align:center;color:var(--bg);font-weight:700;opacity:.35}
+.bar .on{opacity:1}
+.bar span{position:absolute;top:-28px;transform:translateX(-50%);white-space:nowrap;font-weight:700;font-size:14px}
+.bar span::after{content:"";position:absolute;left:50%;top:24px;width:3px;height:46px;margin-left:-1px;background:var(--ink)}
+.ends{display:flex;margin-top:10px;font-size:13px;color:var(--soft)}
+.pick{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:12px;text-align:center}
+.pick.nine{grid-template-columns:repeat(9,minmax(0,1fr));gap:3px}
+.pick div{padding:6px 0;border-radius:10px;border:2px solid transparent;opacity:.5;font-size:14px;line-height:1.3}
+.pick .on{opacity:1;border-color:var(--hot);font-weight:700}
+.pick svg{display:block;width:26px;margin:2px auto 0}.pick b{font-size:19px}
+.rel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:4px;align-items:center;text-align:center;padding-top:18px;margin-top:18px;border-top:1px solid var(--line)}
+.rel svg{display:block;width:52px;margin:0 auto}.rel b{display:block;font-size:18px;line-height:1.35}.rel small{font-size:13px}
+.rel em{font-style:normal;font-weight:700;line-height:1.3}
+.rel em span{display:block;font-size:30px;line-height:1}
+.rel p{grid-column:1/-1;text-align:left;margin-top:8px}
+.note{margin-top:22px;padding:14px 16px;border:2px dashed var(--soft);border-radius:10px}
+.rel .down{color:var(--Earth)}.rel .up{color:var(--Wood)}.rel strong{display:block;margin-top:6px}.rel em .word{font-size:16px;line-height:1.3}.rel em span.down:not(.word){margin-top:8px}
+#rels{margin-top:22px}
+.src{display:inline-block;margin-top:8px;padding:2px 10px;border:1px solid var(--soft);border-radius:20px;font-size:13px;color:var(--soft)}
+.src.add{border:2px dashed var(--hot);color:var(--hot);font-weight:700}
+@media(max-width:350px){#cards{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>ธาตุฮวงจุ้ย</h1>
+  <label for="gender">เพศ / Gender</label>
+  <select id="gender"><option value="male">ชาย / Male</option><option value="female">หญิง / Female</option></select>
+  <div class="row">
+    <div><label for="bday">วัน / Day</label><select id="bday"></select></div>
+    <div><label for="bmonth">เดือน / Month</label><select id="bmonth"></select></div>
+    <div><label for="byear">ปี / Year</label><select id="byear"></select></div>
+  </div>
+  <p id="age"></p>
+</header>
+<main>
+  <section aria-live="polite">
+    <div id="cards"></div>
+    <div id="num"><span id="n"></span><div><span id="g"></span><small id="gen"></small><small id="note"></small></div></div>
+    <div id="warn" hidden><b id="warnh"></b><span class="src add">ไม่ได้มาจากแอป / Not from the app</span><p id="warnth"></p><small id="warnen"></small></div>
+  </section>
+  <section>
+    <h2>3 ประสาน และ 3 สอดคล้อง</h2><small>The two zodiac groups in the app</small><span class="src">จากแอปต้นฉบับ / From the original app</span>
+    <div class="row two">
+      <button id="near" aria-pressed="false">3 ประสาน</button>
+      <button id="tri" aria-pressed="false">3 สอดคล้อง</button>
+    </div>
+    <svg id="wheel" viewBox="0 0 400 400" role="img" aria-label="Zodiac compass"></svg>
+  </section>
+  <section>
+    <h2>ธาตุที่ส่งเสริม ทอนกำลังและทำลาย</h2><small>Which elements support, weaken and destroy each other</small><span class="src">จากแอปต้นฉบับ / From the original app</span>
+    <svg id="cycle" viewBox="0 0 400 400" role="img" aria-label="Wood supports Fire, Fire supports Earth, Earth supports Metal, Metal supports Water, Water supports Wood. The reverse direction weakens. Wood destroys Earth, Earth destroys Water, Water destroys Fire, Fire destroys Metal, Metal destroys Wood."></svg>
+    <div id="rels">
+      <h2>ธาตุทั้ง 3 ของคุณสัมพันธ์กันอย่างไร</h2><small>How your own three elements affect each other</small><span class="src add">ไม่ได้มาจากแอป / Not from the app</span>
+      <div id="rel"></div>
+    </div>
+    <div class="note"><b>ข้อควรทราบ / Please note</b>
+      <p>แอปต้นฉบับแสดงภาพดาวนี้ แต่ไม่ได้อธิบายความหมาย และไม่ได้เทียบธาตุทั้ง 3 ของคุณกับภาพ ส่วนนี้ AI เพิ่มเข้ามาโดยอ่านจากลูกศรในภาพเท่านั้น AI ไม่ใช่ผู้เชี่ยวชาญฮวงจุ้ย และไม่ทราบว่าผลนี้มีความหมายต่อชีวิตคุณอย่างไร โปรดสอบถามผู้เชี่ยวชาญ</p>
+      <small>The original app shows this star but doesn't explain it, and doesn't compare your three elements with it. AI added this part by reading only the arrows in the picture. AI is not a feng shui expert and doesn't know what this means for your life. Please ask an expert.</small></div>
+  </section>
+  <section id="why">
+    <h2>ทำไมถึงได้ผลนี้</h2><small>Why you get this result</small><span class="src">จากแอปต้นฉบับ / From the original app</span><p style="margin-top:10px">กฎการคำนวณทุกข้อมาจากโค้ดของแอป ยกเว้นวันตรุษจีน 12 ปีที่แก้ไขให้ถูกต้อง แอปบอกวิธีคำนวณ แต่ไม่ได้บอกว่าทำไมจึงใช้กฎเหล่านี้</p><small>Every calculation rule comes from the app's code, except Chinese New Year dates corrected for 12 years. The code shows how the answer is worked out, but not why feng shui uses these rules.</small>
+    <article><h3>1. ปีที่ใช้คำนวณ</h3><small>The year used</small><div id="w1"></div></article>
+    <article><h3>2. นักษัตรและธาตุนักษัตร</h3><small>Animal and its element</small><div class="pick" id="w2"></div><p id="w2t"></p></article>
+    <article><h3>3. ธาตุกำเนิด</h3><small>Birth element: only the day and month matter</small><div class="bar" id="w3"></div><div class="ends" id="w3e"></div><p id="w3t"></p></article>
+    <article><h3>4. หมายเลขฮวงจุ้ย</h3><small>Feng shui number</small><div id="w4"></div></article>
+    <article><h3>5. ธาตุฮวงจุ้ย</h3><small>Feng shui element: each number has a fixed one</small><div class="pick nine" id="w5"></div><p id="w5t"></p></article>
+  </section>
+</main>
+<script src="fengshui.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id), F = FengShui;
+const MONTHS = ['Jan / ม.ค.','Feb / ก.พ.','Mar / มี.ค.','Apr / เม.ย.','May / พ.ค.','Jun / มิ.ย.','Jul / ก.ค.','Aug / ส.ค.','Sep / ก.ย.','Oct / ต.ค.','Nov / พ.ย.','Dec / ธ.ค.'];
+const HAN = ['鼠','牛','虎','兔','龍','蛇','馬','羊','猴','雞','狗','豬'];
+const options = (from, to, chosen, text) => { let s = ''; for (let i = from; i <= to; i++) s += `<option value="${i}"${i === chosen ? ' selected' : ''}>${text(i)}</option>`; return s; };
+$('bday').innerHTML = options(1, 31, 18, i => i);
+$('bmonth').innerHTML = options(1, 12, 5, i => MONTHS[i - 1]);
+$('byear').innerHTML = options(F.FIRST_YEAR, F.LAST_YEAR, 1992, i => i + ' / ' + (i + 543));
+
+// Point on a circle; angle in degrees clockwise from the top.
+const at = (cx, cy, r, deg) => [cx + r * Math.sin(deg * Math.PI / 180), cy - r * Math.cos(deg * Math.PI / 180)].map(v => +v.toFixed(1));
+
+const SHAPE = {
+  Water: '<path d="M-20-10q10-8 20 0t20 0M-20 0q10-8 20 0t20 0M-20 10q10-8 20 0t20 0" fill="none" stroke="var(--Water)" stroke-width="5"/>',
+  Wood: '<rect x="-9" y="-19" width="18" height="38" fill="var(--Wood)"/>',
+  Fire: '<path d="M0-19 20 16H-20Z" fill="var(--Fire)"/>',
+  Metal: '<circle r="18" fill="var(--Metal)"/>',
+  Earth: '<rect x="-16" y="-16" width="32" height="32" fill="#efc21a"/>'
+};
+const icon = inside => `<svg viewBox="-36 -36 72 72" aria-hidden="true"><circle r="34" fill="var(--ring)"/>${inside}</svg>`;
+const elementCard = (title, sub, e) => `<div>${icon(SHAPE[e.en])}<b style="color:var(--${e.en})">${e.th}</b><small>${e.en}</small><small>${title}</small></div>`;
+
+// The "why" section. Everything is drawn from result.working, the same steps that made the answer.
+const date = ([d, m]) => MONTHS[m - 1].split(' / ').reverse().map(x => d + ' ' + x);
+const both = (th, en) => `${th}<small>${en}</small>`;
+const small = e => `<svg viewBox="-24 -24 48 48" aria-hidden="true">${SHAPE[e]}</svg>`;
+const line = (th, en, sum, answer) => `<div class="sum"><p>${both(th, en)}</p><b>${sum} <i>${answer}</i></b></div>`;
+const digits = n => String(n).split('').join(' + ') + ' =';
+function why(d, m, y, male) {
+  const r = result, w = r.working, s = w.steps, fy = r.fengShuiYear, z = r.zodiac;
+  const [nt, ne] = date(w.newYear), [bt, be] = date([d, m]);
+  $('w1').innerHTML = line(...(fy === y
+    ? [`เกิด ${bt} ตั้งแต่วันตรุษจีน (${nt}) เป็นต้นไป ใช้ปีเกิดเดิม`, `Born ${be}, on or after Chinese New Year (${ne}), so your year stays`]
+    : [`เกิด ${bt} ก่อนวันตรุษจีน (${nt}) จึงใช้ปีก่อนหน้า`, `Born ${be}, before Chinese New Year (${ne}), so the year before is used`]), fy === y ? '' : y + ' →', fy);
+  $('w2').innerHTML = F.ZODIAC.map(a => `<div${a === z ? ' class="on"' : ''}>${a.th}${small(a.element)}</div>`).join('');
+  $('w2t').innerHTML = both(`ปี ${fy} คือปี${z.th} และ${z.th}เป็นธาตุ${r.zodiacElement.th}เสมอ`, `${fy} is a ${z.en} year, and ${z.en} is always ${z.element}`);
+  const P = F.BIRTH_PERIODS, start = P.map(p => F.dayOfYear(...p.from)), wide = i => ((start[i + 1] ?? 365) - start[i]) / 3.65;
+  const x = F.dayOfYear(d, m) / 3.65;
+  $('w3').innerHTML = P.map((p, i) => `<div${i === w.birthPeriod ? ' class="on"' : ''} style="width:${wide(i)}%;background:var(--${p.element})">${F.ELEMENTS[p.element].th}</div>`).join('') +
+    `<span style="left:clamp(24px,${x}%,calc(100% - 24px))">${bt}</span>`;
+  $('w3e').innerHTML = P.map((p, i) => `<span style="width:${wide(i)}%">${date(p.from)[0]}</span>`).join('');
+  const last = w.birthPeriod === 4, [ft, fe] = date(P[w.birthPeriod].from), next = last ? null : P[w.birthPeriod + 1].from;
+  $('w3t').innerHTML = both(`${bt} อยู่ในช่วงธาตุ${r.birthElement.th} ${last ? `(${ft} ถึงสิ้นปี)` : `(${ft} ถึงก่อน ${date(next)[0]})`}`,
+    `${be} is in the ${r.birthElement.en} period (${last ? `${fe} to the end of the year` : `${fe} until just before ${date(next)[1]}`})`);
+  let h = line('บวกเลขทุกตัวของปี', `Add the digits of ${fy}`, digits(fy), s.sum);
+  if (s.sum >= 10) h += line('ได้ 10 ขึ้นไป บวกอีกครั้ง', '10 or more, so add the digits again', digits(s.sum), s.digit);
+  h += male ? line('ผู้ชาย: เอา 11 ตั้งแล้วลบ', 'Men: 11 minus that number', `11 − ${s.digit} =`, s.raw) : line('ผู้หญิง: บวก 4', 'Women: 4 plus that number', `4 + ${s.digit} =`, s.raw);
+  if (s.raw >= 10) h += line('ได้ 10 ขึ้นไป บวกอีกครั้ง', '10 or more, so add the digits again', digits(s.raw), s.beforeSwap);
+  if (s.wasFive) h += line(`แอปเปลี่ยนเลข 5: ${male ? 'ผู้ชายใช้ 2' : 'ผู้หญิงใช้ 8'} (แอปไม่ได้บอกเหตุผล)`, `The app swaps 5: ${male ? 'men use 2' : 'women use 8'}. The app doesn't say why.`, '5 →', r.number);
+  $('w4').innerHTML = h;
+  $('w5').innerHTML = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => { const q = F.NUMBERS[n];
+    return `<div${n === r.number ? ' class="on"' : ''}><b>${n}</b>${q ? small(q.element) + F.ELEMENTS[q.element].th : '<br>2 / 8'}</div>`; }).join('');
+  $('w5t').innerHTML = both(`หมายเลข ${r.number} คือธาตุ${r.fengShuiElement.th} กลุ่ม${r.group.th}`, `Number ${r.number} is ${r.fengShuiElement.en}, ${r.group.en} group. East: 1, 3, 4, 9. West: 2, 6, 7, 8.`);
+}
+
+// How the three elements relate, using only the arrows in the original picture.
+function relations() {
+  const mine = [['ธาตุกำเนิด', 'birth', result.birthElement.en], ['ธาตุนักษัตร', 'zodiac', result.zodiacElement.en], ['ธาตุฮวงจุ้ย', 'feng shui', result.fengShuiElement.en]];
+  const th = e => F.ELEMENTS[e].th, side = ([role, , e]) => `<div>${icon(SHAPE[e])}<b style="color:var(--${e})">${th(e)}</b><small>${role}</small></div>`;
+  $('rel').innerHTML = [[0, 1], [0, 2], [1, 2]].map(([i, j]) => {
+    const r = F.relation(mine[i][2], mine[j][2]);
+    const [a, b] = r.from === mine[i][2] ? [mine[i], mine[j]] : [mine[j], mine[i]];
+    const [word, en, mark, colour, text] = {
+      same: ['ธาตุเดียวกัน', 'same', '=', 'ink', () => both(`ทั้งคู่เป็นธาตุ${th(r.from)} ในภาพไม่มีลูกศรจากธาตุหนึ่งไปหาธาตุเดียวกัน`, `Both are ${r.from}. The picture has no arrow from an element to itself.`)],
+      supports: ['ส่งเสริม', 'supports', '→', 'Wood', () => `<strong class="up">${th(r.from)} ส่งเสริม ${th(r.to)}</strong><small>${r.from} supports ${r.to}</small><strong class="down">${th(r.to)} ทอนกำลัง ${th(r.from)}</strong><small>${r.to} weakens ${r.from}. On the picture, this arrow goes the opposite way round the circle.</small>`],
+      destroys: ['ทำลาย', 'destroys', '→', 'Fire', () => both(`ในดาว ลูกศร “ทำลาย” ชี้จาก${th(r.from)}ไป${th(r.to)}`, `Inside the star, the “destroys” arrow points from ${r.from} to ${r.to}.`)]
+    }[r.type];
+    return `<div class="rel" data-r="${r.type}">${side(a)}<em style="color:var(--${colour})">${word}<span>${mark}</span><small>${en}</small>${r.type === 'supports' ? '<span class="down">←</span><span class="down word">ทอนกำลัง</span><small>weakens</small>' : ''}</em>${side(b)}<p>${text()}</p></div>`;
+  }).join('');
+  // Ring your elements on the star.
+  $('cycle').querySelectorAll('[data-e]').forEach(c => { const on = mine.some(x => x[2] === c.dataset.e); c.setAttribute('stroke', on ? 'var(--hot)' : 'none'); });
+}
+
+const TRI = ['#2a8fb5', '#0d7a40', '#a03a80', '#c79a00'];
+let mode = '', result;
+
+function wheel() {
+  const group = mode && result[mode], on = i => !group || group.zodiac.includes(F.ZODIAC[i]);
+  let s = '<circle cx="200" cy="200" r="198" fill="var(--ring)"/><circle cx="200" cy="200" r="116" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/>';
+  TRI.forEach((c, t) => {
+    if (mode === 'neighbours' || (mode === 'triangle' && group.id !== t + 1)) return;
+    s += `<polygon points="${[0, 4, 8].map(k => at(200, 200, 114, (t + k) * 30)).join(' ')}" fill="none" stroke="${c}" stroke-width="4"/>`;
+  });
+  F.ZODIAC.forEach((z, i) => {
+    const [x, y] = at(200, 200, 156, i * 30), mine = z === result.zodiac;
+    s += `<g opacity="${on(i) ? 1 : .22}"><circle cx="${x}" cy="${y}" r="35" fill="${mine ? 'var(--top)' : 'var(--bg)'}"/>
+<g fill="${mine ? '#fff' : 'var(--ink)'}"><text x="${x}" y="${y - 15}" font-size="19"${mine ? '' : ' style="fill:var(--hot)"'}>${HAN[i]}</text>
+<text x="${x}" y="${y + 5}" font-size="14" font-weight="600">${z.th}</text><text x="${x}" y="${y + 22}" font-size="13">${z.direction.replace(/\d/, '<tspan font-size="9" dy="4">$&</tspan>')}</text></g></g>`;
+  });
+  $('wheel').innerHTML = s;
+  $('near').setAttribute('aria-pressed', mode === 'neighbours');
+  $('tri').setAttribute('aria-pressed', mode === 'triangle');
+}
+
+function update() {
+  const d = +$('bday').value, m = +$('bmonth').value, y = +$('byear').value;
+  result = F.calculate({ day: d, month: m, year: y, gender: $('gender').value });
+  const z = result.zodiac, a = F.age(d, m, y);
+  $('age').textContent = new Date(y, m - 1, d) > new Date() ? 'วันเกิดในอนาคต / Future birthday' : `${a.years} ปี ${a.months} เดือน ${a.days} วัน`;
+  $('cards').innerHTML =
+    `<div>${icon(`<text font-size="38" fill="var(--hot)">${HAN[F.ZODIAC.indexOf(z)]}</text>`)}<b style="color:var(--hot)">${z.th}</b><small>${z.en}</small><small>นักษัตร</small></div>` +
+    elementCard('ธาตุกำเนิด', '', result.birthElement) + elementCard('ธาตุนักษัตร', '', result.zodiacElement) + elementCard('ธาตุฮวงจุ้ย', '', result.fengShuiElement);
+  $('n').textContent = result.number;
+  $('g').textContent = 'ประเภทฮวงจุ้ย' + result.group.th;
+  $('gen').textContent = `${result.group.en} group, number ${result.number}`;
+  $('note').textContent = result.note || '';
+  const w = result.correction, day = ([d, m]) => [d + ' ' + MONTHS[m - 1].split(' / ')[1], d + ' ' + MONTHS[m - 1].split(' / ')[0]];
+  $('warn').hidden = !w;
+  if (w) {
+    $('warnh').textContent = 'แก้ไขวันตรุษจีนแล้ว / Chinese New Year date corrected';
+    const [at, ae] = day(w.originalDate), [rt, re] = day(w.realDate);
+    $('warnth').textContent = `วันตรุษจีนปี ${y + 543} คือ ${rt} แต่แอปต้นฉบับใช้ ${at} ผลด้านบนใช้วันจริง ส่วนแอปต้นฉบับจะแสดง ${w.zodiac.th} หมายเลข ${w.number}`;
+    $('warnen').textContent = `Chinese New Year ${y} was ${re}, but the original app uses ${ae}. The result above uses the real date. The original app shows ${w.zodiac.en}, number ${w.number}.`;
+  }
+  why(d, m, y, $('gender').value === 'male');
+  relations();
+  mode = '';           // a new birthday resets the compass, as in the original
+  wheel();
+}
+const toggle = to => { mode = mode === to ? '' : to; wheel(); };
+$('near').addEventListener('click', () => toggle('neighbours'));
+$('tri').addEventListener('click', () => toggle('triangle'));
+['gender', 'bday', 'bmonth', 'byear'].forEach(id => $(id).addEventListener('change', update));
+
+// Element cycle: around the circle = supports, star arrows = destroys.
+{
+  const ORDER = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'], cx = 200, cy = 228, R = 105;
+  const p = i => at(cx, cy, R, i * 72);
+  let s = '<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="var(--soft)"/></marker></defs><g fill="none" stroke="var(--soft)" stroke-width="2">';
+  s += `<circle cx="${cx}" cy="${cy}" r="${R}" stroke-width="3"/>`;
+  ORDER.forEach((_, i) => { s += `<path d="M${p(i)}L${p(i + 2)}" marker-end="url(#ar)"/>`; });
+  s += `<path d="M${at(cx, cy, R + 14, 22)}A${R + 14} ${R + 14} 0 0 1 ${at(cx, cy, R + 14, 50)}" marker-end="url(#ar)"/><path d="M${at(cx, cy, R + 14, -22)}A${R + 14} ${R + 14} 0 0 0 ${at(cx, cy, R + 14, -50)}" marker-end="url(#ar)"/></g>`;
+  ORDER.forEach((e, i) => {
+    const [x, y] = at(cx, cy, i ? R + 42 : R + 66, i * 72);
+    s += `<g transform="translate(${x} ${y})"><circle r="31" fill="var(--ring)" stroke-width="4" data-e="${e}"/><g transform="scale(.85)">${SHAPE[e]}</g><text y="42" font-size="16" font-weight="700" style="fill:var(--${e})">${F.ELEMENTS[e].th}</text></g>`;
+  });
+  s += '<g font-size="15" fill="var(--ink)"><text x="306" y="106">ส่งเสริม</text><text x="94" y="106">ทอนกำลัง</text><text x="256" y="182">ทำลาย</text></g>';
+  $('cycle').innerHTML = s;
+}
+update();
+}
+</script>
+</body>
+</html>
