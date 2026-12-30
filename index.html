@@ -93,18 +93,22 @@ main>section:first-child{display:flex;flex-direction:column;margin-top:-36px;pos
 #num{order:-1;margin:0;padding:0 0 16px;border:0;border-bottom:1px solid var(--line);gap:16px}
 #n{display:grid;place-items:center;flex:none;width:80px;height:80px;border-radius:24px;background:var(--top);color:#fff;font-size:52px}
 #g{font-size:20px}
-#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px;text-align:left}
-#cards>div{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:10px;align-content:center;padding:12px 10px;border-radius:16px;background:var(--ring)}
-#cards svg{--ring:var(--bg);grid-area:1/1/4/2;align-self:center;width:44px}
+#cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+#cards>div:first-child{grid-column:1/-1;text-align:left}
+#cards>div{padding:12px 4px;border-radius:16px;background:var(--ring)}
+#cards>div:first-child{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:10px;align-content:center;padding:12px}
+#cards>div:not(:first-child){display:flex;flex-direction:column;align-items:center}
+#cards svg{--ring:var(--bg);grid-area:1/1/4/2;align-self:center;width:44px;order:-2}
+#cards>div:not(:first-child) svg{margin-bottom:6px}
 #cards b{grid-area:2/2;font-size:17px}#cards small{grid-area:3/2;font-size:14px;line-height:1.35}
-#cards small:last-child{grid-area:1/2;font-size:13px}
+#cards small:last-child{grid-area:1/2;order:-1;font-size:13px}
 #warn,.note{border-radius:16px}
 #why{background:none;box-shadow:none;padding:16px 0 0}
 #why>h2,#why>small,#why>p{padding:0 4px}
 #why>.src{margin-left:4px}
 #why article{margin-top:16px;border-radius:20px;box-shadow:0 2px 12px var(--shadow)}
 .rel small,.ends,.src{font-size:14px}
-@media(max-width:350px){#cards{grid-template-columns:1fr}}
+@media(max-width:350px){#cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
